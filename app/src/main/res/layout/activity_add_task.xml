@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_bottom_sheet"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="20dp"
+        android:paddingTop="24dp"
+        android:paddingBottom="40dp">
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="📝" android:textSize="40sp" android:layout_marginBottom="4dp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Tambah Tugas" android:textSize="26sp" android:textStyle="bold"
+            android:textColor="@color/text_primary" android:fontFamily="@font/nunito"
+            android:layout_marginBottom="24dp"/>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:background="@drawable/bg_clay_form_card"
+            android:padding="20dp">
+
+            <!-- Nama Tugas -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="NAMA TUGAS" android:textSize="10sp" android:textStyle="bold"
+                android:textColor="@color/text_muted" android:fontFamily="@font/nunito"
+                android:letterSpacing="0.1" android:layout_marginBottom="8dp"/>
+            <EditText android:id="@+id/etNamaTugas" android:layout_width="match_parent"
+                android:layout_height="56dp" android:hint="Contoh: Makalah AI"
+                android:background="@drawable/bg_clay_edittext" android:paddingHorizontal="16dp"
+                android:textColor="@color/text_primary" android:textColorHint="@color/text_muted"
+                android:fontFamily="@font/nunito" android:layout_marginBottom="16dp"/>
+
+            <!-- Mata Kuliah -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="MATA KULIAH" android:textSize="10sp" android:textStyle="bold"
+                android:textColor="@color/text_muted" android:fontFamily="@font/nunito"
+                android:letterSpacing="0.1" android:layout_marginBottom="8dp"/>
+            <EditText android:id="@+id/etMatkulTugas" android:layout_width="match_parent"
+                android:layout_height="56dp" android:hint="Contoh: Kecerdasan Buatan"
+                android:background="@drawable/bg_clay_edittext" android:paddingHorizontal="16dp"
+                android:textColor="@color/text_primary" android:textColorHint="@color/text_muted"
+                android:fontFamily="@font/nunito" android:layout_marginBottom="16dp"/>
+
+            <!-- Prioritas -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="PRIORITAS" android:textSize="10sp" android:textStyle="bold"
+                android:textColor="@color/text_muted" android:fontFamily="@font/nunito"
+                android:letterSpacing="0.1" android:layout_marginBottom="8dp"/>
+            <RadioGroup android:id="@+id/rgPrioritas" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:orientation="horizontal"
+                android:layout_marginBottom="16dp">
+                <RadioButton android:id="@+id/rbRendah" android:layout_width="0dp"
+                    android:layout_weight="1" android:layout_height="56dp"
+                    android:text="Rendah" android:buttonTint="@color/border_black"
+                    android:textColor="@color/text_primary" android:fontFamily="@font/nunito"/>
+                <RadioButton android:id="@+id/rbSedang" android:layout_width="0dp"
+                    android:layout_weight="1" android:layout_height="56dp"
+                    android:text="Sedang" android:buttonTint="@color/border_black"
+                    android:checked="true"
+                    android:textColor="@color/text_primary" android:fontFamily="@font/nunito"/>
+                <RadioButton android:id="@+id/rbTinggi" android:layout_width="0dp"
+                    android:layout_weight="1" android:layout_height="56dp"
+                    android:text="Tinggi" android:buttonTint="@color/border_black"
+                    android:textColor="@color/text_primary" android:fontFamily="@font/nunito"/>
+            </RadioGroup>
+
+            <!-- Deadline -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="DEADLINE (KETUK UNTUK MEMILIH TANGGAL)" android:textSize="10sp" android:textStyle="bold"
+                android:textColor="@color/text_muted" android:fontFamily="@font/nunito"
+                android:letterSpacing="0.1" android:layout_marginBottom="8dp"/>
+            <EditText android:id="@+id/etDeadline" android:layout_width="match_parent"
+                android:layout_height="56dp" android:hint="Pilih tanggal &amp; waktu"
+                android:background="@drawable/bg_clay_edittext" android:paddingHorizontal="16dp"
+                android:textColor="@color/text_primary" android:textColorHint="@color/text_muted"
+                android:fontFamily="@font/nunito" android:inputType="none"
+                android:focusable="false" android:clickable="true"
+                android:layout_marginBottom="16dp"/>
+
+            <!-- Pengingat -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="INGATKAN SEBELUM DEADLINE" android:textSize="10sp"
+                android:textStyle="bold" android:textColor="@color/text_muted"
+                android:fontFamily="@font/nunito" android:letterSpacing="0.1"
+                android:layout_marginBottom="8dp"/>
+            <Spinner android:id="@+id/spinnerPengingat" android:layout_width="match_parent"
+                android:layout_height="56dp" android:background="@drawable/bg_clay_edittext"
+                android:paddingHorizontal="12dp" android:layout_marginBottom="28dp"/>
+
+            <androidx.appcompat.widget.AppCompatButton android:id="@+id/btnSimpanTugas" android:layout_width="match_parent"
+                android:layout_height="60dp" android:text="Simpan Tugas"
+                android:textSize="16sp" android:textStyle="bold" android:textColor="@color/text_dark"
+                android:fontFamily="@font/nunito" android:background="@drawable/bg_clay_button"
+                android:stateListAnimator="@null" android:layout_marginTop="12dp"/>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

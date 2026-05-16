@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Task card matching designapk/task_management exactly:
+     White card with hard black shadow, left colored accent bar, badge pill, bold title, category chip, checkmark -->
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/cardTask"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="14dp"
+    android:clickable="true"
+    android:focusable="true"
+    android:foreground="?attr/selectableItemBackground"
+    android:orientation="horizontal">
+
+    <!-- Left accent color bar (priority indicator) -->
+    <View
+        android:id="@+id/viewPriorityBar"
+        android:layout_width="6dp"
+        android:layout_height="match_parent"
+        android:background="@color/accent_pink"/>
+
+    <!-- Card body (white, hard shadow via background) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/bg_card_white"
+        android:padding="16dp">
+
+        <!-- Top row: badge pill + 3-dot menu -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="8dp">
+
+            <!-- Deadline badge pill -->
+            <TextView
+                android:id="@+id/tvDeadline"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="DUE TODAY"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:textColor="@color/text_dark"
+                android:fontFamily="@font/nunito"
+                android:textAllCaps="true"
+                android:background="@drawable/bg_filter_pill_active"
+                android:paddingHorizontal="12dp"
+                android:paddingVertical="5dp"/>
+
+            <Space android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1"/>
+
+            <!-- 3-dot menu icon -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="⋮"
+                android:textSize="20sp"
+                android:textColor="@color/text_muted"/>
+        </LinearLayout>
+
+        <!-- Task Title (large bold) -->
+        <TextView
+            android:id="@+id/tvNamaTugas"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Complete Research Paper Draft"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_dark"
+            android:fontFamily="@font/nunito"
+            android:maxLines="2"
+            android:ellipsize="end"
+            android:layout_marginBottom="6dp"/>
+
+        <!-- Description line (muted) -->
+        <TextView
+            android:id="@+id/tvDescTugas"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textSize="13sp"
+            android:textColor="@color/text_muted"
+            android:fontFamily="@font/nunito"
+            android:maxLines="2"
+            android:ellipsize="end"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Bottom row: category chip + check -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <!-- Category chip -->
+            <LinearLayout
+                android:id="@+id/tvPrioritas"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:background="@drawable/bg_filter_pill_inactive"
+                android:paddingHorizontal="12dp"
+                android:paddingVertical="6dp"
+                android:layout_centerVertical="true">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="📁 "
+                    android:textSize="12sp"/>
+
+                <TextView
+                    android:id="@+id/tvMatkulTugas"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Matkul"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/text_dark"
+                    android:fontFamily="@font/nunito"/>
+            </LinearLayout>
+
+            <!-- Check button -->
+            <CheckBox
+                android:id="@+id/cbTugas"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:layout_alignParentEnd="true"
+                android:layout_centerVertical="true"
+                android:buttonTint="@color/border_black"
+                android:scaleX="1.2"
+                android:scaleY="1.2"/>
+        </RelativeLayout>
+    </LinearLayout>
+</LinearLayout>

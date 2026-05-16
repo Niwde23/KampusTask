@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        values-night/themes.xml — cukup extend dari Base.Theme.TaskTrek
+        Semua konfigurasi dark sudah di values/themes.xml (Theme.Material3.Dark)
+        AppCompatDelegate.MODE_NIGHT_YES di Application.java memastikan ini selalu aktif.
+    -->
+    <style name="Theme.TaskTrek" parent="Base.Theme.TaskTrek"/>
+</resources>

@@ -1,0 +1,22 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+**/build/
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Keystore files (PENTING: jangan pernah commit file ini!)
+*.jks
+*.keystore
+
+# Python scripts sementara
+*.py
+
+# Thumbnail PNG di root (bukan asset app)
+/*.png
+/*.jpg

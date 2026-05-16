@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Home icon — filled style (match designapk material-symbols FILL=1) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="26dp"
+    android:height="26dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Filled home icon -->
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M12,3L2,12h3v8h5v-5h4v5h5v-8h3L12,3z"/>
+</vector>

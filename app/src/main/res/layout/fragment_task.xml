@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_main">
+
+    <!-- ===== FILTER PILLS (horizontal scroll) ===== -->
+    <HorizontalScrollView
+        android:id="@+id/filterScrollView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:paddingHorizontal="16dp"
+        android:paddingVertical="12dp"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/filterSemua"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:text="SEMUA"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:textColor="@color/text_dark"
+                android:fontFamily="@font/nunito"
+                android:gravity="center"
+                android:paddingHorizontal="18dp"
+                android:background="@drawable/bg_filter_pill_active"
+                android:layout_marginEnd="10dp"/>
+
+            <TextView
+                android:id="@+id/filterUrgent"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:text="MENDESAK"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:textColor="@color/text_dark"
+                android:fontFamily="@font/nunito"
+                android:gravity="center"
+                android:paddingHorizontal="18dp"
+                android:background="@drawable/bg_filter_pill_inactive"
+                android:layout_marginEnd="10dp"/>
+
+
+            <TextView
+                android:id="@+id/filterSelesai"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:text="SELESAI"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:textColor="@color/text_dark"
+                android:fontFamily="@font/nunito"
+                android:gravity="center"
+                android:paddingHorizontal="18dp"
+                android:background="@drawable/bg_filter_pill_inactive"
+                android:layout_marginEnd="10dp"/>
+
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <!-- Separator bawah filter pills -->
+    <View
+        android:id="@+id/filterTaskSeparator"
+        android:layout_width="match_parent"
+        android:layout_height="2dp"
+        android:background="@color/border_black"
+        android:layout_below="@id/filterScrollView"/>
+
+    <!-- ===== RECYCLER VIEW ===== -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvTask"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/filterTaskSeparator"
+        android:clipToPadding="false"
+        android:paddingTop="8dp"
+        android:paddingBottom="100dp"
+        android:paddingHorizontal="16dp"/>
+
+    <!-- ===== EMPTY STATE ===== -->
+    <LinearLayout
+        android:id="@+id/layoutEmptyTask"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/filterTaskSeparator"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="80dp"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="32dp"
+        android:visibility="gone">
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="🎉" android:textSize="56sp" android:layout_marginBottom="12dp"/>
+
+        <TextView
+            android:id="@+id/tvEmptyTaskTitle"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Semua tugas beres!" android:textSize="22sp"
+            android:textStyle="bold" android:textColor="@color/text_dark"
+            android:fontFamily="@font/nunito" android:gravity="center"
+            android:textAllCaps="true"
+            android:layout_marginBottom="20dp"/>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Belum ada tugas." android:textSize="14sp"
+            android:textColor="@color/text_muted"
+            android:fontFamily="@font/nunito" android:gravity="center"/>
+    </LinearLayout>
+
+    <!-- ===== FAB (yellow circle) ===== -->
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fabAddTask"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentEnd="true"
+        android:layout_marginEnd="20dp"
+        android:layout_marginBottom="24dp"
+        android:src="@android:drawable/ic_input_add"
+        app:tint="@color/text_dark"
+        app:backgroundTint="@color/accent_yellow"
+        app:fabCustomSize="64dp"
+        app:borderWidth="3dp"
+        app:elevation="6dp"/>
+
+</RelativeLayout>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark Mode Clay Palette -->
+    <color name="clay_bg">#1A1625</color>
+    <color name="clay_purple">#A78BFA</color>
+    <color name="clay_purple_light">#C4B5FD</color>
+    <color name="clay_purple_dark">#7C3AED</color>
+    <color name="clay_pink">#F9A8D4</color>
+    <color name="clay_pink_dark">#EC4899</color>
+    <color name="clay_card_peach">#3D2810</color>
+    <color name="clay_card_peach_shadow">#7A4F20</color>
+    <color name="clay_card_mint">#0D2B24</color>
+    <color name="clay_card_mint_shadow">#1A5C4A</color>
+    <color name="clay_card_white">#2D2640</color>
+    <color name="clay_red">#FC8181</color>
+    <color name="clay_red_dark">#C53030</color>
+    <color name="clay_text_dark">#F1EEF9</color>
+    <color name="clay_text_medium">#B8AED4</color>
+    <color name="clay_border">#3D3460</color>
+    <color name="clay_tab_unselected">#6B5E8A</color>
+    <color name="white">#FFFFFF</color>
+</resources>

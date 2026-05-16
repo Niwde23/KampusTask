@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:background="@drawable/bg_bottom_sheet" android:fillViewport="true">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:paddingHorizontal="20dp"
+        android:paddingTop="24dp" android:paddingBottom="32dp">
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="✏️" android:textSize="48sp" android:layout_marginBottom="4dp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Edit Jadwal" android:textSize="26sp" android:textStyle="bold"
+            android:textColor="@color/text_primary" android:fontFamily="@font/nunito"
+            android:layout_marginBottom="24dp"/>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:background="@drawable/bg_clay_form_card"
+            android:padding="20dp">
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Nama Mata Kuliah" android:textSize="13sp" android:textStyle="bold"
+                android:textColor="@color/text_muted" android:fontFamily="@font/nunito"
+                android:layout_marginBottom="6dp"/>
+            <EditText android:id="@+id/etEditMatkul" android:layout_width="match_parent"
+                android:layout_height="56dp" android:background="@drawable/bg_clay_edittext"
+                android:paddingHorizontal="16dp"
+                android:textColor="@color/text_primary" android:fontFamily="@font/nunito"
+                android:layout_marginBottom="16dp"/>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Ruangan" android:textSize="13sp" android:textStyle="bold"
+                android:textColor="@color/text_muted" android:fontFamily="@font/nunito"
+                android:layout_marginBottom="6dp"/>
+            <EditText android:id="@+id/etEditRuangan" android:layout_width="match_parent"
+                android:layout_height="56dp" android:background="@drawable/bg_clay_edittext"
+                android:paddingHorizontal="16dp"
+                android:textColor="@color/text_primary" android:fontFamily="@font/nunito"
+                android:layout_marginBottom="16dp"/>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Hari" android:textSize="13sp" android:textStyle="bold"
+                android:textColor="@color/text_muted" android:fontFamily="@font/nunito"
+                android:layout_marginBottom="6dp"/>
+            <Spinner android:id="@+id/spinnerEditHari" android:layout_width="match_parent"
+                android:layout_height="56dp" android:background="@drawable/bg_clay_edittext"
+                android:paddingHorizontal="12dp" android:layout_marginBottom="16dp"/>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Waktu Kelas (Ketuk untuk memilih jam)" android:textSize="13sp" android:textStyle="bold"
+                android:textColor="@color/text_muted" android:fontFamily="@font/nunito"
+                android:layout_marginBottom="6dp"/>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:layout_marginBottom="28dp">
+                <EditText android:id="@+id/etEditWaktuMulai" android:layout_width="0dp"
+                    android:layout_weight="1" android:layout_height="56dp"
+                    android:hint="Mulai (07:00)" android:background="@drawable/bg_clay_edittext"
+                    android:paddingHorizontal="16dp"
+                    android:textColor="@color/text_primary" android:fontFamily="@font/nunito"
+                    android:singleLine="true" android:maxLines="1"
+                    android:inputType="none" android:focusable="false" android:clickable="true"
+                    android:layout_marginEnd="8dp"/>
+                <EditText android:id="@+id/etEditWaktuSelesai" android:layout_width="0dp"
+                    android:layout_weight="1" android:layout_height="56dp"
+                    android:hint="Selesai (09:30)" android:background="@drawable/bg_clay_edittext"
+                    android:paddingHorizontal="16dp"
+                    android:textColor="@color/text_primary" android:fontFamily="@font/nunito"
+                    android:singleLine="true" android:maxLines="1"
+                    android:inputType="none" android:focusable="false" android:clickable="true"/>
+            </LinearLayout>
+
+            <androidx.appcompat.widget.AppCompatButton android:id="@+id/btnUpdateJadwal" android:layout_width="match_parent"
+                android:layout_height="60dp" android:text="Simpan Perubahan ✅"
+                android:textSize="16sp" android:textStyle="bold" android:textColor="@color/text_dark"
+                android:fontFamily="@font/nunito" android:background="@drawable/bg_clay_button"
+                android:stateListAnimator="@null"
+                android:layout_marginBottom="12dp"/>
+
+            <androidx.appcompat.widget.AppCompatButton android:id="@+id/btnHapusJadwal" android:layout_width="match_parent"
+                android:layout_height="60dp" android:text="Hapus Jadwal 🗑️"
+                android:textSize="16sp" android:textStyle="bold" android:textColor="@color/white"
+                android:fontFamily="@font/nunito" android:background="@drawable/bg_clay_button_red"
+                android:stateListAnimator="@null"/>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

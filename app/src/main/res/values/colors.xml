@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ============================================= -->
+    <!--    NEOBRUTALISM PALETTE — KampusTask          -->
+    <!-- ============================================= -->
+
+    <!-- === Backgrounds === -->
+    <color name="bg_main">#F0F0F0</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="bg_deep">#F0F0F0</color>
+    <color name="bg_surface">#FFFFFF</color>
+    <color name="bg_elevated">#FFFFFF</color>
+
+    <!-- === Borders & Shadows === -->
+    <color name="border_black">#111111</color>
+    <color name="border_subtle">#111111</color>
+    <color name="border_glow">#111111</color>
+
+    <!-- === Accents (Taskulia / designapk exact) === -->
+    <color name="accent_yellow">#FFD700</color>
+    <color name="accent_pink">#FF2D78</color>
+    <color name="accent_cyan">#00D4FF</color>
+    <color name="accent_lime">#BFFF00</color>
+    <color name="accent_green">#BFFF00</color>
+
+    <!-- === Text === -->
+    <color name="text_dark">#111111</color>
+    <color name="text_primary">#111111</color>
+    <color name="text_muted">#666666</color>
+    <color name="text_secondary">#666666</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- === Card Fills (Neo-Brutalist Bento) === -->
+    <color name="card_yellow">#FFD700</color>
+    <color name="card_cyan">#00D4FF</color>
+    <color name="card_pink">#FFB3CB</color>
+    <color name="card_lime">#BFFF00</color>
+    <color name="card_red_urgent">#FF2D78</color>
+
+    <!-- === Backward-compat aliases === -->
+    <color name="accent_violet">#111111</color>
+    <color name="accent_violet_dark">#111111</color>
+    <color name="accent_mint">#BFFF00</color>
+    <color name="accent_mint_dark">#BFFF00</color>
+    <color name="accent_coral">#FF2D78</color>
+    <color name="accent_coral_dark">#FF2D78</color>
+    <color name="accent_amber">#FFD700</color>
+    <color name="accent_amber_dark">#FFD700</color>
+    <color name="accent_purple">#FF2D78</color>
+    <color name="clay_bg">#F0F0F0</color>
+    <color name="clay_purple">#111111</color>
+    <color name="clay_text_medium">#666666</color>
+    <color name="clay_border">#111111</color>
+</resources>

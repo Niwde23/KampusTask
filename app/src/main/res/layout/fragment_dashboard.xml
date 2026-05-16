@@ -1,0 +1,337 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_main">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingBottom="120dp">
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="20dp"
+            android:paddingTop="24dp">
+
+
+
+            <!-- ===== GREETING ===== -->
+            <TextView
+                android:id="@+id/tvGreeting"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="HALO, ALEX!"
+                android:textSize="36sp"
+                android:textStyle="bold"
+                android:textColor="@color/text_dark"
+                android:fontFamily="@font/nunito"
+                android:textAllCaps="true"/>
+
+            <TextView
+                android:id="@+id/tvHariTanggal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Jumat, 16 Mei 2025"
+                android:textSize="14sp"
+                android:textColor="@color/text_muted"
+                android:fontFamily="@font/nunito"
+                android:layout_marginBottom="20dp"/>
+
+            <!-- ===== URGENT TASK CARD (Pink) ===== -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/bg_card_urgent"
+                android:padding="20dp"
+                android:layout_marginBottom="28dp">
+
+                <!-- URGENT badge — white bg + black border (neo-brutalist) -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="URGENT"
+                    android:textSize="11sp"
+                    android:textStyle="bold"
+                    android:textColor="#111111"
+                    android:fontFamily="@font/nunito"
+                    android:background="@drawable/bg_badge_bordered"
+                    android:paddingHorizontal="10dp"
+                    android:paddingVertical="4dp"
+                    android:layout_marginBottom="12dp"/>
+
+                <!-- Task title -->
+                <TextView
+                    android:id="@+id/tvTotalTugas"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Tugas Paling Mendesak"
+                    android:textSize="28sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/white"
+                    android:fontFamily="@font/nunito"
+                    android:textAllCaps="true"
+                    android:maxLines="2"
+                    android:layout_marginBottom="8dp"/>
+
+                <TextView
+                    android:id="@+id/tvMatkulUrgent"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Deadline hari ini"
+                    android:textSize="14sp"
+                    android:textColor="#FFE0EC"
+                    android:fontFamily="@font/nunito"
+                    android:layout_marginBottom="16dp"/>
+            </LinearLayout>
+
+            <!-- ===== TODAY'S CLASSES header ===== -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="12dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:text="KELAS HARI INI"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/text_dark"
+                    android:fontFamily="@font/nunito"
+                    android:textAllCaps="true"/>
+
+                <TextView
+                    android:id="@+id/btnViewAllSchedule"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="LIHAT SEMUA"
+                    android:textSize="13sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/accent_cyan"
+                    android:fontFamily="@font/nunito"
+                    android:paddingVertical="8dp"
+                    android:paddingHorizontal="4dp"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:foreground="?attr/selectableItemBackgroundBorderless"/>
+            </LinearLayout>
+
+            <!-- Underline for section header -->
+            <View
+                android:layout_width="160dp"
+                android:layout_height="3dp"
+                android:background="@color/border_black"
+                android:layout_marginBottom="14dp"/>
+
+            <!-- ===== JADWAL CARD (Cyan) ===== -->
+            <LinearLayout
+                android:id="@+id/cardJadwalHariIni"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/bg_card_cyan"
+                android:padding="20dp"
+                android:layout_marginBottom="24dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:layout_marginBottom="8dp">
+
+                    <!-- Badge hari -->
+                    <TextView
+                        android:id="@+id/tvJadwalBadge"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Tidak ada jadwal hari ini"
+                        android:textSize="11sp"
+                        android:textStyle="bold"
+                        android:textColor="#111111"
+                        android:fontFamily="@font/nunito"
+                        android:background="@drawable/bg_badge_bordered"
+                        android:paddingHorizontal="8dp"
+                        android:paddingVertical="3dp"
+                        android:layout_marginEnd="8dp"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="📐"
+                        android:textSize="18sp"/>
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/tvJadwalMatkul"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Tidak ada kelas"
+                    android:textSize="24sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/text_dark"
+                    android:fontFamily="@font/nunito"
+                    android:textAllCaps="true"
+                    android:layout_marginBottom="4dp"/>
+
+                <TextView
+                    android:id="@+id/tvJadwalDetail"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Santai dulu ☕"
+                    android:textSize="14sp"
+                    android:textColor="@color/text_dark"
+                    android:fontFamily="@font/nunito"/>
+            </LinearLayout>
+
+            <!-- ===== WEEKLY GOAL CARD (White) ===== -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:background="@drawable/bg_card_white"
+                android:padding="20dp"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="12dp">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="TARGET MINGGU INI"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/text_dark"
+                        android:fontFamily="@font/nunito"
+                        android:textAllCaps="true"/>
+
+                    <TextView
+                        android:id="@+id/tvTugasSelesai"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="0 / 0 Tugas Selesai"
+                        android:textSize="14sp"
+                        android:textColor="@color/text_muted"
+                        android:fontFamily="@font/nunito"
+                        android:layout_marginTop="4dp"/>
+                </LinearLayout>
+
+                <!-- Progress bar placeholder -->
+                <TextView
+                    android:layout_width="72dp"
+                    android:layout_height="72dp"
+                    android:text="—"
+                    android:textSize="32sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/text_muted"
+                    android:gravity="center"/>
+            </LinearLayout>
+
+            <!-- ===== STATS ROW (2 mini cards) ===== -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="16dp">
+
+                <!-- TUGAS AKTIF -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:background="@drawable/bg_card_white"
+                    android:padding="16dp"
+                    android:gravity="center"
+                    android:layout_marginEnd="10dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="#"
+                        android:textSize="22sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/text_muted"
+                        android:layout_marginBottom="6dp"/>
+
+                    <TextView
+                        android:id="@+id/tvExamsSoon"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="0"
+                        android:textSize="28sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/text_dark"
+                        android:fontFamily="@font/nunito"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="TUGAS AKTIF"
+                        android:textSize="10sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/text_muted"
+                        android:fontFamily="@font/nunito"
+                        android:letterSpacing="0.1"/>
+                </LinearLayout>
+
+                <!-- Day Streak -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:background="@drawable/bg_card_white"
+                    android:padding="16dp"
+                    android:gravity="center">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="*"
+                        android:textSize="22sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/text_muted"
+                        android:layout_marginBottom="6dp"/>
+
+                    <TextView
+                        android:id="@+id/tvDayStreak"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="0"
+                        android:textSize="28sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/text_dark"
+                        android:fontFamily="@font/nunito"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="TUGAS SELESAI"
+                        android:textSize="10sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/text_muted"
+                        android:fontFamily="@font/nunito"
+                        android:letterSpacing="0.1"/>
+                </LinearLayout>
+            </LinearLayout>
+
+        </LinearLayout>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

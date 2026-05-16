@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Array referensi sertifikat Google Fonts (dibutuhkan oleh font/nunito.xml) -->
+    <array name="com_google_android_gms_fonts_certs">
+        <item>@array/com_google_android_gms_fonts_certs_prod</item>
+    </array>
+
+    <!-- Sertifikat produksi Google Fonts Provider (com.google.android.gms) -->
+    <string-array name="com_google_android_gms_fonts_certs_prod">
+        <item>
+            MIIEQzCCAyugAwIBAgIJAMLgh0ZkSjCNMA0GCSqGSIb3DQEBBAUAMHMxCzAJBgNV
+            BAYTAlVTMRMwEQYDVQQIEwpDYWxpZm9ybmlhMRYwFAYDVQQHEw1Nb3VudGFpbiBW
+            aWV3MRQwEgYDVQQKEwtHb29nbGUgSW5jLjEQMA4GA1UECxMHQW5kcm9pZDEPMA0G
+            A1UEAxMGR29vZ2xlMB4XDTEyMDkxMzIwNDgxOFoXDTQyMDkwNjIwNDgxOFowgYgx
+            CzAJBgNVBAYTAlVTMRMwEQYDVQQIEwpDYWxpZm9ybmlhMRYwFAYDVQQHEw1Nb3Vu
+            dGFpbiBWaWV3MRQwEgYDVQQKEwtHb29nbGUgSW5jLjEQMA4GA1UECxMHQW5kcm9p
+            ZDEUMBIGA1UEAxMLR29vZ2xlIEluYzCBnzANBgkqhkiG9w0BAQEFAAOBjQAwgYkC
+            gYEA2bR/Wm+VmXPXKt8LjMDjxuRcbkfNxMNtaRN0bK48fhFEFQKDMRVGU9R+Kb0d
+            2e9M8RSCQNM/OJoFYa2HKSD0fNpyR7UNSmXp8I7VTGnFCgb3FQZpO+VjKdOHMVZ
+            s7p4IDvlp+qsf2HKSY/bNnfKlq9hLn3OQa3HPzECAwEAAaOCAUowggFGMB0GA1Ud
+        </item>
+    </string-array>
+</resources>

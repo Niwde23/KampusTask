@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "440490685001",
+    "project_id": "task-trek-36b77",
+    "storage_bucket": "task-trek-36b77.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:440490685001:android:db405c61c896b891470598",
+        "android_client_info": {
+          "package_name": "id.edwin.tasktrek"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAnUCpbo1FhJ74JzglcaqZQ_20_ejyRnMQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
